@@ -55,6 +55,23 @@ Each publication follows a standard structure:
 3. Add `cite.bib` with BibTeX citation
 4. Optional: Add `featured.jpg/png` for publication image
 
+## Hugo & Theme Upgrade Notes (evaluated Nov 2026)
+
+- **Versions:** Netlify builds with Hugo 0.119.0; local Hugo is newer (0.170.x, needs Dart Sass via `brew install sass/sass/sass`). The theme is Wowchemy v5 (Bootstrap), frozen since 2023 and no longer maintained.
+- **Local patches for newer Hugo** (harmless on 0.119):
+  - `layouts/shortcodes/table.html` replaces the removed `getCSV` function.
+  - `layouts/partials/blocks/about.biography.html` works around Hugo ≥0.146 template lookup, which otherwise renders the avatar block instead of the biography.
+  - `_build` was renamed to `build` in `content/authors/_index.md`.
+- **Successor theme:** HugoBlox Kit (`github.com/HugoBlox/kit/modules/blox`, Tailwind). Moving to it is a full migration, not an update:
+  - It needs Hugo ≥0.161.1, Node ≥22 and npm Tailwind. Hugo 0.170 also needs `^tailwindcss$` added to `security.exec.allow`.
+  - Config moves under `hugoblox:`. Authors move to `data/authors/<slug>.yaml` with the avatar at `assets/media/authors/<slug>.*`.
+  - Sections become `publications/blog/projects/events`, so page addresses change and need redirects.
+  - The 84 custom templates in `layouts/` don't carry over, and the contact block has no Formspree form.
+- **Fonts on the new theme:** a test migration on a throwaway branch built successfully. The current fonts can be reproduced with a custom `data/fonts/minimal.yaml`:
+  - Families: Montserrat for headings (weight 400), Roboto for body and menu text, Roboto Mono for code.
+  - Line heights: 1.25 for headings, 1.65 for body.
+  - Size: the root font size (16.17px, 21px at ≥58em) must be set through a `head-end` hook.
+
 ## Key Files to Understand
 - `go.mod` - Hugo module dependencies
 - `netlify.toml` - Deployment configuration
