@@ -10,3 +10,5 @@ go.sum
 .hugo_build.lock
 .DS_Store
 marc.bruyere.io.code-workspace
+# Private LaTeX CV (own private repo: mbruyere/MyCV_AweSome). Never commit: contains phone numbers and cover letters.
+/cv/
