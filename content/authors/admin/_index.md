@@ -81,7 +81,7 @@ I'm currently Principal Network Architect in the CTO Office at Mbryonics, where 
 
 Before joining Mbryonics, I led the transformation and innovation of Airbus's global network operations. Before that, I led its network automation team.
 
-I keep an active research profile alongside this industry work. I'm an Associate Researcher at the SAMOVAR lab (Télécom SudParis, Institut Polytechnique de Paris), where I co-supervise CIFRE PhD students. I hold a Ph.D. from LAAS-CNRS on open-source SDN for Internet Exchange Points. I also serve the research community on technical programme committees, including as TPC co-chair of the WIN 2026 workshop.
+I keep an active research profile alongside this industry work. I'm an Associate Researcher at the SAMOVAR lab (Télécom SudParis, Institut Polytechnique de Paris), where I co-supervise CIFRE PhD students. I hold a Ph.D. from LAAS-CNRS on open-source SDN for Internet Exchange Points.
 
 A CCIE Emeritus, I specialise in innovative SDN solutions, intent-based networking and operational research. My work combines academic rigour with real-world applicability, with a focus on network architecture for large-scale environments.
 
