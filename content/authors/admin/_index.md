@@ -14,10 +14,12 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: Senior Researcher
+role: Principal Network Architect
 
 # Organizations/Affiliations to show in About widget
 organizations:
+  - name: Mbryonics
+    url: https://mbryonics.com
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include how to make computer talking together for human.
@@ -73,13 +75,15 @@ email: ''
 highlight_name: true
 ---
 
-Bringing over than two  decades of experience in advanced networking, I've contributed to industry giants like Cisco, Vivendi Universal, and Internet Initiative Japan Lab. 
+With more than two decades of experience in advanced networking, I've worked with industry leaders such as Cisco, Vivendi Universal and Internet Initiative Japan (IIJ), where I spent nearly six years as a Senior Researcher at IIJ Research Lab in Tokyo.
 
-A CCIE Emeritus and Ph.D. holder, my expertise spans innovative SDN solutions and impactful operational research. 
+I'm currently Principal Network Architect in the CTO Office at Mbryonics, where I design the architecture for an Internet in Space, bringing terrestrial networking principles to satellite and free-space optical communications.
 
-My work integrates academic rigor with real-world applicability, focusing on network architecture design for large-scale environments.
+Before joining Mbryonics, I led the transformation and innovation of Airbus's global network operations. Before that, I led its network automation team.
 
- I'm open to opportunities to apply my unique skill set in operational research, driving technological advancements and practical solutions.
+I keep an active research profile alongside this industry work. I'm an Associate Researcher at the SAMOVAR lab (Télécom SudParis, Institut Polytechnique de Paris), where I co-supervise CIFRE PhD students. I hold a Ph.D. from LAAS-CNRS on open-source SDN for Internet Exchange Points. I also serve the research community on technical programme committees, including as TPC co-chair of the WIN 2026 workshop.
+
+A CCIE Emeritus, I specialise in innovative SDN solutions, intent-based networking and operational research. My work combines academic rigour with real-world applicability, with a focus on network architecture for large-scale environments.
 
 <!-- My recent Ph.D. work in advanced networking technologies has strengthened my expertise, particularly in designing and implementing full-stack network architectures for large-scale environments involving complex trade-offs.
 
